@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    color: #1a1a2e;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ヘッダー */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #0d1b2a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+.nav-list a {
+    color: #e0e6ed;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-list a:hover {
+    color: #4da8da;
+}
+
+/* ハンバーガーメニュー(スマホ用ボタンの見た目) */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* メインビジュアル */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0d1b2a, #1b3a5c);
+    color: #fff;
+}
+
+.hero-catch {
+    font-size: 32px;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 18px 48px;
+    background-color: #4da8da;
+    color: #0d1b2a;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #3b8bb8;
+}
+
+/* 共通セクションタイトル */
+.section-title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+    color: #0d1b2a;
+}
+
+/* プログラム */
+.program {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.program-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.program-item {
+    background-color: #f4f7fa;
+    padding: 40px 32px;
+    width: 280px;
+    border-radius: 8px;
+    border-top: 4px solid #4da8da;
+}
+
+.program-name {
+    font-size: 19px;
+    margin-bottom: 16px;
+    color: #0d1b2a;
+}
+
+.program-text {
+    font-size: 14px;
+    color: #555;
+}
+
+/* 料金プラン */
+.price {
+    background-color: #f4f7fa;
+    padding: 100px 20px;
+}
+
+.price-list {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.price-item {
+    background-color: #fff;
+    padding: 44px 32px;
+    width: 280px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(13, 27, 42, 0.08);
+}
+
+.price-featured {
+    background-color: #0d1b2a;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.price-plan {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.price-value {
+    font-size: 30px;
+    font-weight: bold;
+    color: #4da8da;
+    margin-bottom: 12px;
+}
+
+.price-value span {
+    font-size: 14px;
+    color: inherit;
+}
+
+.price-detail {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* 無料体験(CTA) */
+.trial {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #1b3a5c, #4da8da);
+    color: #fff;
+}
+
+.trial-text {
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+.trial-btn {
+    display: inline-block;
+    padding: 20px 56px;
+    background-color: #fff;
+    color: #0d1b2a;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.trial-btn:hover {
+    background-color: #e0e6ed;
+}
+
+/* アクセス */
+.access {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.access-info p {
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.access-label {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+    color: #4da8da;
+}
+
+/* フッター */
+.footer {
+    background-color: #0d1b2a;
+    color: #e0e6ed;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+/* ===== ここからアニメーション用の設定 ===== */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== スマホ対応 ===== */
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: #0d1b2a;
+        transition: right 0.4s ease;
+        display: flex;
+        align-items: center;
+    }
+
+    .nav.active {
+        right: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 32px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-catch {
+        font-size: 24px;
+    }
+
+    .price-featured {
+        transform: scale(1);
+    }
+}
